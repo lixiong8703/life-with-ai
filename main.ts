@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
-export const ENTRY = "My AI summarized the meeting I slept through and gave me three action items — now even my naps come with homework.";
+export const ENTRY = "I whispered my grocery list so I wouldn't wake the baby; the assistant loudly confirmed, 'ADDING WINE AND DIAPERS.'";
 
 export function validateEntry(text: string): void {
   const chars = [...text].length;
@@ -34,6 +34,4 @@ function main(): void {
   console.log(`wrote ${[...ENTRY].length} chars to ${outPath}`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
-  main();
-}
+main();
